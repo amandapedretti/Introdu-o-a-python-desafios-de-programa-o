@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competição de Programação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Competição de Programação</h1>
+
+    <div class="container">
+        <h2>Informações da Competição</h2>
+
+        <label for="ano">Ano:</label>
+        <input type="text" id="ano" placeholder="Ex: II">
+
+        <label for="titulo">Título:</label>
+        <input type="text" id="titulo" placeholder="Ex: Competição de programação da start">
+
+        <label for="local">Local:</label>
+        <input type="text" id="local" placeholder="Ex: São Paulo">
+
+        <label for="tema">Tema:</label>
+        <input type="text" id="tema" placeholder="Ex: Estática">
+
+        <button id="btnAtualizar">Atualizar Competição</button>
+
+        <h2>Adicionar Participante</h2>
+        <input type="text" id="novoParticipante" placeholder="Nome do participante">
+        <button id="btnAdicionar">Adicionar</button>
+
+        <div class="lista" id="infoCompeticao">
+            <!-- Informações da competição aparecerão aqui -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
